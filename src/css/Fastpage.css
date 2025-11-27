@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smoooth;
+}
+.container{
+    width: 100%;
+    max-width: 1182px;
+    height: 522px;
+    margin: 30px auto;
+    display:  flex;
+}
+
+.rightbox{
+      display: flex;
+      flex-direction: column;
+     justify-content: center;
+     width: 649px;
+    
+}
+.underbox{
+    height: 188px;
+    width: 528px;
+    margin: 0 auto;
+      
+
+}
+h1{
+    font-size: 86px;
+    font-weight: 700;
+    line-height: 120px;
+}
+.underbox button{
+    margin-left: 53%;
+    width: 220px;
+    height: 44px;
+    background:#000000;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+     border: 1px solid black;
+      transition: background-color .4s ease-in;
+}
+
+.underbox button:hover{
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 1px solid black;
+    transition: background-color .3s ease-in;
+     font-size: 16px;
+    font-weight: 600;
+}
+
+.underbox button link{
+    text-decoration: none;
+    color: white;
+}
